@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Login Page</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/styles/styles-index.css">
+</head>
+
+<body>
+    <nav class="top">Welcome</nav>
+
+    <div class="agent-status">
+        <div class="agent-info">
+
+            <p>Agent ID: <span id="agent-id"></span></p>
+            <p>Status: <span id="agent-status-text"></span></p>
+        </div>
+        <div class="upper-settings">
+            <div class="icons"><a href="#"><i class="fas fa-magnifying-glass" title="Search"></i></a></div>
+            <div class="icons"><a href="#"><i class="fas fa-sync" title="Refresh"></i></a></div>
+            <div class="icons"><a href="#"><i class="fas fa-th" title="Dial Pad"></i></a></div>
+            <div class="icons"><a href="#"><i class="fas fa-question-circle" title="Help"></i></a></div>
+            <div class="icons"><a href="#"><i class="fas fa-cog" title="Settings"></i></a></div>
+        </div>
+    </div>
+
+    <main>
+        <div id="custom-alert" class="custom-alert">
+            <div class="custom-alert-content">
+                <p id="alert-text">
+                <p>You have chosen to <strong>record your session</strong>.</p>
+
+                <p>Each call will be <strong>recorded automatically</strong> when you press <strong>Answer/Accept
+                        Call</strong> and will stop when you press <strong>Hang Up</strong>.</p>
+
+                <p>Make sure to <strong>allow microphone access</strong> when prompted.</p>
+
+                <p>The recording will be <strong>autosaved</strong> in your <strong>Downloads folder</strong>.</p>
+
+                <p>You can use these recordings later to <strong>review your vocabulary</strong> and <strong>practice
+                        your skills</strong>.</p>
+
+                <p>If you don’t want to record your session, <strong>uncheck the box</strong>.</p>
+                </p>
+                <button id="alert-ok">OK</button>
+            </div>
+        </div>
+        <div class="container" id="container">
+            <form id="form">
+
+                <div class=" input-container">
+                    <label for="username">Agent ID</label>
+                    <input id="username" name="username" type="text">
+                </div>
+                <div class="input-container">
+                    <label for="password">Password</label>
+                    <input id="password" name="password" type="password">
+                </div>
+                <div class="input-container-record">
+                    <label for="record">Do you want to record?</label>
+                    <input id="record" name="record" type="checkbox">
+                </div>
+                <input type="button" name="Login" value="Login" id="login-button">
+
+            </form>
+        </div>
+    </main>
+
+    <script src="/js/index-js.js">    </script>
+
+</body>
+
+</html>

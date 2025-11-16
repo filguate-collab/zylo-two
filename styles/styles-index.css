@@ -1,0 +1,232 @@
+html,
+        body {
+            height: 100%;
+        }
+
+        body {
+
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            flex-direction: column;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+
+
+        }
+
+        nav {
+            background-color: blue;
+            height: 70px;
+            margin: 0;
+            text-align: center;
+            align-items: center;
+            color: white;
+            font-weight: bold;
+            background-color: #0B5ED7;
+            font-size: 2em;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        /* top options  */
+
+        .agent-status {
+            color: #0B5ED7;
+            font-weight: none;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            padding: 2px 0;
+            font-size: 0.9rem;
+            line-height: 1;
+            margin: 0 10px 0 10px;
+        }
+
+        .agent-info {
+            font-weight: bolder;
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-start;
+            gap: 20px;
+        }
+
+        .upper-settings {
+            height: auto;
+
+            display: flex;
+            justify-content: flex-end;
+            gap: 20px;
+        }
+
+        .icons i {
+            font-size: 20px;
+            color: #0B5ED7;
+            transition: color 0.3s ease;
+        }
+
+        .icons i:hover {
+            color: #094AA1;
+        }
+
+
+
+        main {
+            background-color: #F5F5F5;
+            display: flex;
+            flex: 1;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .container {
+
+            width: 100%;
+            border: solid 2px rgba(102, 102, 102, 0.966);
+            border-radius: 10px;
+            color: #0B5ED7;
+            flex: 1;
+
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            padding: 40px;
+        }
+
+        .input-container {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            gap: 5px;
+            color: #094AA1;
+
+            font-weight: 600;
+
+            font-size: 0.95em;
+            align-items: center;
+            /* centra label e input */
+            text-align: center;
+            /* centra el texto del label */
+            width: 100%;
+
+        }
+
+        .input-container-record {
+            display: flex;
+            flex-direction: row;
+            gap: 5px;
+            color: #094AA1;
+
+            font-weight: 600;
+
+            font-size: 0.95em;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+
+        }
+
+        #record {
+            transform: scale(1.5);
+            /* 1.5 = 150% del tamaño original */
+            margin: 0 auto;
+            /* centra horizontalmente si está en un contenedor */
+        }
+
+
+        #username,
+        #password {
+            border-radius: 6px;
+            border: solid 1px #094AA1;
+            width: 260px;
+            /* ancho fijo */
+            min-width: unset;
+            padding: 10px 12px;
+            font-size: 16px;
+            outline: none;
+            transition: 0.2s ease;
+            box-sizing: border-box;
+        }
+
+        #username:focus,
+        #password:focus {
+            border-color: #094AA1;
+            /* Más brillante */
+            box-shadow: 0 0 5px #094AA1;
+            /* Glow discreto */
+        }
+
+        #login-button {
+            background-color: transparent;
+            color: #094AA1;
+            border: 2px solid #094AA1;
+            padding: 10px 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            width: 260px;
+            box-sizing: border-box;
+        }
+
+        #login-button:hover {
+            background-color: #094AA1;
+            color: white;
+        }
+
+        /* CSS: estilo del popup -----------------------------------------------*/
+        .custom-alert {
+            display: none;
+            /* oculto por defecto */
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            /* overlay semitransparente */
+            /*display: flex;*/
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+
+        .display {
+            display: flex;
+        }
+
+        .custom-alert-content {
+            background: white;
+            border: 2px solid #094AA1;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            width: 300px;
+            font-family: Arial, sans-serif;
+            color: #094AA1;
+        }
+
+        .custom-alert-content button {
+            background-color: #0B5ED7;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            margin-top: 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .custom-alert-content button:hover {
+            background-color: #094AA1;
+        }

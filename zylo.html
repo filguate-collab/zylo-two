@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Zylo</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--fonts-->
+    <link rel="stylesheet" href="/styles/styles.css">
+</head>
+
+<body>
+    <nav>
+        <div id="timer">
+            <h4>TIMER</h4>
+            <div class="call-timer">
+                <span id="horas">00</span>:<span id="minutes">00</span>:<span id="seconds">00</span>
+            </div>
+        </div>
+
+        <div id="button-sel">
+            <a href="#" id="selected-button">Default</a>
+            <ul id="list">
+                <li><a href="#">Available</a></li>
+                <li><a href="#">After Call Work</a></li>
+                <li><a href="#">Break</a></li>
+                <li><a href="#">Lunch</a></li>
+                <li><a href="#">Special Project</a></li>
+                <li><a href="#">On Call</a></li>
+                <li><a href="#">Log Out</a></li>
+            </ul>
+
+
+        </div>
+
+    </nav>
+    <div class="agent-status">
+        <div class="agent-info">
+            <p>Agent: <span id="agent-name">Mynor</span></p>
+            <p>Agent ID: <span id="agent-id">7569845</span></p>
+            <p>Status: <span id="agent-status-text">Available</span></p>
+        </div>
+        <div class="upper-settings">
+            <div class="icons"><a href="#"><i class="fas fa-magnifying-glass" title="Seach"></i></a></div>
+            <div class="icons"><a href="#"><i class="fas fa-sync" title="Refresh"></i></a></div>
+            <div class="icons"><a href="#"><i class="fas fa-th" title="Dial Pad"></i>
+                </a></div>
+
+            <div class="icons"><a href="#"><i class="fas fa-question-circle" title="Help"></i></a></div> <!-- Help -->
+            <div class="icons"><a href="#"><i class="fas fa-cog" title="Settings"></i></a></div> <!-- Settings -->
+
+        </div>
+    </div>
+
+    <main>
+        <div class="new-call" id="new-call">
+            <span id="type">Incoming Call</span>
+            <span id="skill">Care_English_101</span>
+            <span id="priority">High</span>
+            <span id="number">+1-555-0123-2547</span>
+            <button id="answer-btn">Answer</button>
+            <button id="hangup-btn">Hang Up</button>
+            <audio id="ring-tone" src="/assets/ring.wav" preload="auto"></audio>
+            <audio id="ring-tone2" src="/assets/english.mp3" preload="auto"></audio>
+        </div>
+
+        <div class="contol-btns" id="control-btns">
+            <span id="minutes-call">00</span>:<span id="seconds-call">00</span>
+            <div class="controler"><a href="#"><i class="fas fa-pause-circle"></i></a></div>
+            <div class="controler"><a href="#"><i class="fas fa-exchange-alt"></i></a></div>
+            <div class="controler"><a href="#"><i class="fas fa-user-friends"></i></a></div>
+            <div class="controler"><a href="#"><i class="fas fa-microphone-slash"></i></a></div>
+            <div class="controler"><a href="#"><i class="fas fa-volume-up"></i></a></div>
+
+            </i></a>
+        </div>
+
+        </div>
+        <table class="table">
+            <thead>
+                <th>Skill/Queue</th>
+                <th>Call Type</th>
+                <th>Start Time</th>
+                <th>Duration</th>
+                <th>Number</th>
+                <th>Action</th>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Sales_US SPA</td>
+                    <td>Incoming</td>
+                    <td>09:15 AM</td>
+                    <td>00:04:32</td>
+                    <td>+1-350-1123-2547</td>
+                    <td><button class="call-back-btn">Call Back</button></td>
+                </tr>
+                <tr>
+                    <td>Care_English_101</td>
+                    <td>Outgoing</td>
+                    <td>10:02 AM</td>
+                    <td>00:02:15</td>
+                    <td>+1-650-6987-6543</td>
+                    <td><button class="call-back-btn">Call Back</button></td>
+                </tr>
+                <tr>
+                    <td>TechSupport_502</td>
+                    <td>Incoming</td>
+                    <td>10:45 AM</td>
+                    <td>00:05:50</td>
+                    <td>+1-256-9456-7890</td>
+                    <td><button class="call-back-btn">Call Back</button></td>
+                </tr>
+                <tr>
+                    <td>Sales_US ENG</td>
+                    <td>Incoming</td>
+                    <td>11:20 AM</td>
+                    <td>00:03:40</td>
+                    <td>+1-245-3678-1234</td>
+                    <td><button class="call-back-btn">Call Back</button></td>
+                </tr>
+            </tbody>
+        </table>
+
+
+
+
+    </main>
+
+
+
+    <script src="/js/script.js"></script>
+    <script src="/js/cronometro.js"></script>
+    <script src="/js/mediaRecorder.js"></script>
+    <script src="https://kit.fontawesome.com/c65ec1437d.js" crossorigin="anonymous"></script>
+</body>
+
+</html>
